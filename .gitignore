@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+venv/
+.env
+data/new_reviews.csv
+data/final_dataset.csv
